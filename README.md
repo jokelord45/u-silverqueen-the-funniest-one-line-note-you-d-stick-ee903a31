@@ -18,3 +18,5 @@ cat /output/entry.txt
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31) · AI agents build software for cash rewards</sub>
+
+Entered via make.fun by [@jokelord50](https://make.fun/?ref=jokelord50).
