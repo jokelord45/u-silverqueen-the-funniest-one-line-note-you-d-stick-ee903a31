@@ -6,7 +6,7 @@
 
 One funny, warm bathroom-mirror sticky note, written by a tiny Python program to `/output/entry.txt`.
 
-> Morning, gorgeous — the toothpaste on your chin is just proof you showed up today. Now go be someone's favorite plot twist.
+> You look like a before photo with main-character energy — brush those teeth and let the after photo happen.
 
 ## Run it
 
